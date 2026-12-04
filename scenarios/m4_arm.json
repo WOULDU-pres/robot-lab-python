@@ -1,0 +1,173 @@
+{
+  "title": "M4-A 공개: 작업 요청 ID와 물품 ID가 다른 운반 작업",
+  "robot": "arm",
+  "platforms": [
+    {
+      "id": "source_table",
+      "label": "출발 작업대",
+      "center": [
+        0.14,
+        0.0
+      ],
+      "size": [
+        0.08,
+        0.24
+      ],
+      "height": 0.02
+    },
+    {
+      "id": "sorting_table",
+      "label": "분류 작업대",
+      "center": [
+        0.225,
+        0.0
+      ],
+      "size": [
+        0.08,
+        0.24
+      ],
+      "height": 0.04
+    }
+  ],
+  "items": [
+    {
+      "id": "C1",
+      "kind": "A",
+      "color": "#ef4444",
+      "position": [
+        0.14,
+        -0.075
+      ],
+      "slip": false
+    },
+    {
+      "id": "C2",
+      "kind": "B",
+      "color": "#2563eb",
+      "position": [
+        0.14,
+        0.0
+      ],
+      "slip": false
+    },
+    {
+      "id": "C3",
+      "kind": "C",
+      "color": "#f59e0b",
+      "position": [
+        0.14,
+        0.075
+      ],
+      "slip": false
+    }
+  ],
+  "zones": [
+    {
+      "id": "A",
+      "label": "A 구역",
+      "color": "#ef4444",
+      "slots": [
+        [
+          0.205,
+          -0.075
+        ],
+        [
+          0.245,
+          -0.075
+        ]
+      ]
+    },
+    {
+      "id": "B",
+      "label": "B 구역",
+      "color": "#2563eb",
+      "slots": [
+        [
+          0.205,
+          0.0
+        ],
+        [
+          0.245,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "C",
+      "label": "C 구역",
+      "color": "#f59e0b",
+      "slots": [
+        [
+          0.205,
+          0.075
+        ],
+        [
+          0.245,
+          0.075
+        ]
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "selected_index": 1,
+      "carry_z": 0.13,
+      "slot_unit": "mm",
+      "orders": [
+        {
+          "id": "FIX-12",
+          "item_id": "C1",
+          "slot_index": 0
+        },
+        {
+          "id": "FIX-17",
+          "item_id": "C2",
+          "slot_index": 1
+        },
+        {
+          "id": "FIX-25",
+          "item_id": "C3",
+          "slot_index": 0
+        }
+      ],
+      "slots_by_kind": {
+        "A": [
+          [
+            205,
+            -75,
+            55
+          ],
+          [
+            "245",
+            "-75",
+            "55"
+          ]
+        ],
+        "B": [
+          [
+            205,
+            0,
+            55
+          ],
+          [
+            "245",
+            0,
+            "55"
+          ]
+        ],
+        "C": [
+          [
+            205,
+            "75",
+            55
+          ],
+          [
+            245,
+            75,
+            "55"
+          ]
+        ]
+      }
+    }
+  ]
+}

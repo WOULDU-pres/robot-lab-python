@@ -1,0 +1,113 @@
+{
+  "title": "M5 공개 A: 잠시 통로를 비웠다가 다시 막는 사람",
+  "robot": "turtlebot",
+  "map": {
+    "bounds": [
+      0.0,
+      0.0,
+      5.0,
+      4.0
+    ],
+    "aisles": [
+      [
+        0.25,
+        0.25,
+        4.75,
+        2.0
+      ],
+      [
+        2.0,
+        0.25,
+        3.4,
+        3.75
+      ],
+      [
+        0.25,
+        2.3,
+        4.75,
+        3.75
+      ]
+    ]
+  },
+  "pallets": [],
+  "start": {
+    "x": 0.7,
+    "y": 1.0,
+    "yaw": 0.0
+  },
+  "obstacles": [
+    {
+      "id": "P1",
+      "kind": "person",
+      "speed": 0.6,
+      "trigger": {
+        "time": 8.0
+      },
+      "path": [
+        [
+          1.65,
+          1.0
+        ],
+        [
+          1.65,
+          1.05
+        ],
+        [
+          1.65,
+          1.0
+        ],
+        [
+          1.65,
+          1.7
+        ]
+      ],
+      "loop": false
+    }
+  ],
+  "marks": {
+    "route": [],
+    "goals": [],
+    "stops": []
+  },
+  "noise": 0.0,
+  "seed": 0,
+  "time_limit": 100.0,
+  "tasks": [
+    {
+      "id": "DEL-501",
+      "turn_speed": 1.0,
+      "max_steps": 650,
+      "wait_limit_steps": 50,
+      "stop_distance": 0.3,
+      "slow_distance": 0.6,
+      "slow_speed": 0.08,
+      "cruise_speed": 0.15,
+      "segments": [
+        {
+          "id": "S1",
+          "goal": [
+            2.7,
+            1.0
+          ],
+          "heading": "E"
+        },
+        {
+          "id": "S2",
+          "goal": [
+            2.7,
+            3.0
+          ],
+          "heading": "N"
+        },
+        {
+          "id": "S3",
+          "goal": [
+            4.1,
+            3.0
+          ],
+          "heading": "E"
+        }
+      ]
+    }
+  ]
+}

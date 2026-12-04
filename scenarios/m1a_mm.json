@@ -1,0 +1,56 @@
+{
+  "title": "M1-A 좌표 해석: 정수, mm",
+  "robot": "arm",
+  "platforms": [
+    {
+      "id": "table",
+      "label": "좌표 검증 작업대",
+      "center": [
+        0.2,
+        0.0
+      ],
+      "size": [
+        0.2,
+        0.24
+      ],
+      "height": 0.02
+    }
+  ],
+  "items": [
+    {
+      "id": "C1",
+      "kind": "A",
+      "color": "#ef4444",
+      "position": [
+        0.25,
+        0.08
+      ],
+      "slip": false
+    }
+  ],
+  "zones": [
+    {
+      "id": "TARGET",
+      "label": "목표 위치",
+      "color": "#22c55e",
+      "slots": [
+        [
+          0.21,
+          -0.05
+        ]
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "M1A-02",
+      "target": [
+        210,
+        -50,
+        120
+      ],
+      "unit": "mm",
+      "scale_to_m": 0.001
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "M4-B 공개: 정지 거리와 같은 거리의 벽 앞에서 출발",
+  "robot": "turtlebot",
+  "map": {
+    "bounds": [
+      0.0,
+      0.0,
+      2.0,
+      2.0
+    ],
+    "aisles": [
+      [
+        0.1,
+        0.1,
+        1.9,
+        1.9
+      ]
+    ]
+  },
+  "pallets": [],
+  "start": {
+    "x": 1.5,
+    "y": 1.0,
+    "yaw": 0.0
+  },
+  "obstacles": [],
+  "marks": {
+    "route": [],
+    "goals": [],
+    "stops": []
+  },
+  "seed": 0,
+  "time_limit": 10.0,
+  "tasks": [
+    {
+      "id": "DEBUG-BOT-01",
+      "steps": 5,
+      "stop_distance": 0.5,
+      "slow_distance": 0.75,
+      "slow_speed": 0.08,
+      "cruise_speed": 0.15
+    }
+  ]
+}

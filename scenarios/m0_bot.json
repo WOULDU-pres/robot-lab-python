@@ -1,0 +1,42 @@
+{
+  "title": "M0 개발환경 확인: 터틀봇",
+  "robot": "turtlebot",
+  "map": {
+    "bounds": [
+      0.0,
+      0.0,
+      2.0,
+      2.0
+    ],
+    "aisles": [
+      [
+        0.1,
+        0.1,
+        1.9,
+        1.9
+      ]
+    ]
+  },
+  "pallets": [],
+  "start": {
+    "x": 1.0,
+    "y": 1.0,
+    "yaw": 0.0
+  },
+  "obstacles": [],
+  "marks": {
+    "route": [],
+    "goals": [],
+    "stops": []
+  },
+  "seed": 0,
+  "time_limit": 10.0,
+  "tasks": [
+    {
+      "robot": "turtlebot",
+      "linear": 0.2,
+      "angular": 0.0,
+      "steps": 5
+    }
+  ]
+}

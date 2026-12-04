@@ -1,0 +1,56 @@
+{
+  "title": "M1-A 좌표 해석: 숫자 문자열, cm",
+  "robot": "arm",
+  "platforms": [
+    {
+      "id": "table",
+      "label": "좌표 검증 작업대",
+      "center": [
+        0.2,
+        0.0
+      ],
+      "size": [
+        0.2,
+        0.24
+      ],
+      "height": 0.02
+    }
+  ],
+  "items": [
+    {
+      "id": "C1",
+      "kind": "A",
+      "color": "#ef4444",
+      "position": [
+        0.25,
+        0.08
+      ],
+      "slip": false
+    }
+  ],
+  "zones": [
+    {
+      "id": "TARGET",
+      "label": "목표 위치",
+      "color": "#22c55e",
+      "slots": [
+        [
+          0.18,
+          0.06
+        ]
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "M1A-01",
+      "target": [
+        "18",
+        "6",
+        "13"
+      ],
+      "unit": "cm",
+      "scale_to_m": 0.01
+    }
+  ]
+}

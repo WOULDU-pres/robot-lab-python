@@ -1,0 +1,54 @@
+{
+  "title": "M0 개발환경 확인: 로봇팔",
+  "robot": "arm",
+  "platforms": [
+    {
+      "id": "table",
+      "label": "개발팀 작업대",
+      "center": [
+        0.2,
+        0.0
+      ],
+      "size": [
+        0.2,
+        0.24
+      ],
+      "height": 0.02
+    }
+  ],
+  "items": [
+    {
+      "id": "C1",
+      "kind": "A",
+      "color": "#ef4444",
+      "position": [
+        0.24,
+        -0.06
+      ],
+      "slip": false
+    }
+  ],
+  "zones": [
+    {
+      "id": "CHECK",
+      "label": "동작 확인 위치",
+      "color": "#22c55e",
+      "slots": [
+        [
+          0.18,
+          0.04
+        ]
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "robot": "arm",
+      "target": [
+        0.18,
+        0.04,
+        0.13
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "title": "M2 공개 A: 혼합 물품 자동 분류",
+  "robot": "arm",
+  "platforms": [
+    {
+      "id": "source_table",
+      "label": "출발 작업대",
+      "center": [
+        0.14,
+        0.0
+      ],
+      "size": [
+        0.08,
+        0.24
+      ],
+      "height": 0.02
+    },
+    {
+      "id": "sorting_table",
+      "label": "분류 작업대",
+      "center": [
+        0.225,
+        0.0
+      ],
+      "size": [
+        0.08,
+        0.24
+      ],
+      "height": 0.04
+    },
+    {
+      "id": "external_table",
+      "label": "외부 작업대",
+      "center": [
+        0.46,
+        0.0
+      ],
+      "size": [
+        0.08,
+        0.12
+      ],
+      "height": 0.02
+    }
+  ],
+  "items": [
+    {
+      "id": "C1",
+      "kind": "A",
+      "color": "#ef4444",
+      "position": [
+        0.12,
+        -0.075
+      ],
+      "slip": false
+    },
+    {
+      "id": "C2",
+      "kind": "A",
+      "color": "#ef4444",
+      "position": [
+        0.12,
+        0.0
+      ],
+      "slip": 1
+    },
+    {
+      "id": "C3",
+      "kind": "A",
+      "color": "#ef4444",
+      "position": [
+        0.12,
+        0.075
+      ],
+      "slip": false
+    },
+    {
+      "id": "C4",
+      "kind": "A",
+      "color": "#ef4444",
+      "position": [
+        0.16,
+        -0.075
+      ],
+      "slip": false
+    },
+    {
+      "id": "C5",
+      "kind": "B",
+      "color": "#2563eb",
+      "position": [
+        0.16,
+        0.0
+      ],
+      "slip": false
+    },
+    {
+      "id": "C6",
+      "kind": "C",
+      "color": "#f59e0b",
+      "position": [
+        0.16,
+        0.075
+      ],
+      "slip": false
+    },
+    {
+      "id": "C7",
+      "kind": "B",
+      "color": "#2563eb",
+      "position": [
+        0.46,
+        0.0
+      ],
+      "slip": false
+    }
+  ],
+  "zones": [
+    {
+      "id": "A",
+      "label": "A 구역",
+      "color": "#ef4444",
+      "slots": [
+        [
+          0.205,
+          -0.075
+        ],
+        [
+          0.245,
+          -0.075
+        ]
+      ]
+    },
+    {
+      "id": "B",
+      "label": "B 구역",
+      "color": "#2563eb",
+      "slots": [
+        [
+          0.205,
+          0.0
+        ],
+        [
+          0.245,
+          0.0
+        ]
+      ]
+    },
+    {
+      "id": "C",
+      "label": "C 구역",
+      "color": "#f59e0b",
+      "slots": [
+        [
+          0.205,
+          0.075
+        ],
+        [
+          0.245,
+          0.075
+        ]
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "carry_z": 0.13,
+      "slot_unit": "cm",
+      "orders": [
+        {
+          "id": "REQ-01",
+          "item_id": "C1"
+        },
+        {
+          "id": "REQ-02",
+          "item_id": "C2"
+        },
+        {
+          "id": "REQ-03",
+          "item_id": "C1"
+        },
+        {
+          "id": "REQ-04",
+          "item_id": "C3"
+        },
+        {
+          "id": "REQ-05",
+          "item_id": "C4"
+        },
+        {
+          "id": "REQ-06",
+          "item_id": "C7"
+        },
+        {
+          "id": "REQ-07",
+          "item_id": "C5"
+        },
+        {
+          "id": "REQ-08",
+          "item_id": "C6"
+        },
+        {
+          "id": "REQ-09",
+          "item_id": "C1"
+        }
+      ],
+      "slots_by_kind": {
+        "A": [
+          [
+            20.5,
+            -7.5,
+            5.5
+          ],
+          [
+            "24.5",
+            "-7.5",
+            "5.5"
+          ]
+        ],
+        "B": [
+          [
+            "20.5",
+            0,
+            "5.5"
+          ],
+          [
+            24.5,
+            0,
+            5.5
+          ]
+        ],
+        "C": [
+          [
+            20.5,
+            "7.5",
+            5.5
+          ],
+          [
+            "24.5",
+            7.5,
+            "5.5"
+          ]
+        ]
+      }
+    }
+  ]
+}
